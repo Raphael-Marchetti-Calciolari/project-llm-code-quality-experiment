@@ -1,17 +1,18 @@
 # documentos/
 
-Registro de decisões do experimento e roteiro da coleta.
+Texto final do TCC, registro de decisões do experimento e roteiro da coleta.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
+| [`TCC_Raphael_Marchetti_Calciolari.pdf`](TCC_Raphael_Marchetti_Calciolari.pdf) | Texto final do TCC |
 | [`DECISOES_SESSAO_CLAUDE_CODE.md`](DECISOES_SESSAO_CLAUDE_CODE.md) | Log cronológico das decisões, desvios e ocorrências da coleta e da redação do TCC |
 | [`ROTEIRO_COLETA.md`](ROTEIRO_COLETA.md) | Procedimento executado em cada etapa (geração, verificação e correção) |
 
 ## Documentos não versionados
 
-O texto do TCC, as entregas das etapas anteriores e o material de apoio do curso (manual de normas, metodologias de pesquisa e modelos) ficam fora do repositório: contêm dados pessoais ou são material de terceiros (PECEGE/USP-Esalq). Foram removidos também do histórico do git em 2026-10-02.
+As entregas das etapas anteriores e o material de apoio do curso (manual de normas, metodologias de pesquisa e modelos) ficam fora do repositório: contêm dados pessoais ou são material de terceiros (PECEGE/USP-Esalq). Foram removidos também do histórico do git em 2026-10-02. O texto final do TCC, removido na mesma data, voltou ao repositório em PDF em 2026-12-23.
 
 - **TCC:** "Validações programáticas e por agentes na qualidade de código gerado por modelos de linguagem", MBA em Engenharia de Software, USP/Esalq, 2026. É a fonte oficial de resultados, discussão e limitações.
 - **Normas de formatação:** seguem o manual de normas para trabalhos de conclusão de curso do MBA USP/Esalq, disponível aos alunos do curso.

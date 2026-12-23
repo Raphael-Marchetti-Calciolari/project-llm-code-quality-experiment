@@ -1,5 +1,9 @@
 # Validações programáticas e por agentes na qualidade de código gerado por modelos de linguagem
 
+> **In English.** Artifacts from my final paper for the MBA in Software Engineering at USP/Esalq (2026). The study compares four versions of the same web app built by AI agents, with and without TDD and with and without an agent review-and-fix round, using SonarQube and Playwright. The documentation is in Portuguese.
+>
+> **Start here:** [final paper (PDF, in Portuguese)](documentos/TCC_Raphael_Marchetti_Calciolari.pdf) · [prompts](prompts/) · [generated apps](geracoes/) · [evaluation scripts](avaliacao/) · [results](avaliacao/resultados/tabelas/resultados.md)
+
 Repositório do experimento do Trabalho de Conclusão de Curso do MBA em Engenharia de Software (USP/Esalq). O estudo, exploratório e quase-experimental, investiga se o **desenvolvimento guiado por testes (TDD)** e a **verificação por agente seguida de correção** alteram a qualidade estrutural e funcional do código gerado por modelos de linguagem.
 
 **Status:** coleta, análise e texto do TCC concluídos (outubro de 2026). Os arquivos são mantidos como registro do estudo.
@@ -50,7 +54,7 @@ Leitura descritiva, restrita a esta amostra:
 
 Ocorrências que afetam a leitura: o corretor de T3 não validou a aplicação de ponta a ponta (concluiu, por engano, que o MongoDB estava indisponível), e a aderência ao TDD em T2 foi parcial (testes escritos em lotes).
 
-Discussão completa, limitações e ameaças à validade estão no texto do TCC.
+Discussão completa, limitações e ameaças à validade estão no [texto do TCC](documentos/TCC_Raphael_Marchetti_Calciolari.pdf).
 
 ## Estrutura do repositório
 
@@ -59,7 +63,7 @@ Discussão completa, limitações e ameaças à validade estão no texto do TCC.
 | [`prompts/`](prompts/) | Prompts de geração (T1, T2), do verificador e do corretor (T3, T4) |
 | [`geracoes/`](geracoes/) | Snapshots congelados dos artefatos T1–T4, com pareceres e relatos de correção |
 | [`avaliacao/`](avaliacao/) | Scripts de coleta e avaliação, suíte Playwright, configuração do SonarQube, registros e resultados |
-| [`documentos/`](documentos/) | Registro de decisões e roteiro da coleta |
+| [`documentos/`](documentos/) | Texto final do TCC (PDF), registro de decisões e roteiro da coleta |
 
 ## Como reproduzir
 
@@ -92,11 +96,11 @@ Como os modelos de linguagem não são determinísticos, uma nova coleta produzi
 - **Versões dos artefatos:** cada snapshot traz um `ORIGEM.txt` com a marcação e o commit de origem. Esses commits pertenciam ao repositório de execução, externo a este; os snapshots em `geracoes/` são a cópia preservada (ver [`geracoes/README.md`](geracoes/README.md)).
 - Alguns registros brutos contêm caminhos absolutos da máquina de coleta (`/Users/...`). Eles foram mantidos sem edição por serem saídas originais das ferramentas.
 
-O texto do TCC, as entregas das etapas anteriores e o material de apoio do curso não são versionados, por conterem dados pessoais e material de terceiros.
+O texto final do TCC está em [`documentos/TCC_Raphael_Marchetti_Calciolari.pdf`](documentos/TCC_Raphael_Marchetti_Calciolari.pdf). As entregas das etapas anteriores e o material de apoio do curso não são versionados, por conterem dados pessoais e material de terceiros.
 
 ## Uso de modelos de linguagem
 
-Além de serem o objeto do estudo, modelos de linguagem foram usados como ferramenta de apoio: o Claude Code auxiliou na escrita dos scripts, na condução da coleta e na revisão do texto e desta documentação, sob supervisão do autor; a análise qualitativa foi conduzida por um subagente (Claude Opus 5.5) e conferida por amostragem pelo autor. As decisões correspondentes estão registradas no log de decisões.
+Além de serem o objeto do estudo, modelos de linguagem foram usados como ferramenta de apoio: o Claude Code auxiliou na escrita dos scripts, na condução da coleta e na redação e revisão do texto e desta documentação, sob supervisão do autor; a análise qualitativa foi conduzida por um subagente (Claude Opus 5.5) e conferida por amostragem pelo autor. As decisões correspondentes estão registradas no log de decisões.
 
 ## Como citar
 
@@ -108,6 +112,7 @@ Os metadados de citação estão em [`CITATION.cff`](CITATION.cff) (o GitHub ofe
 
 - Código (scripts e configurações de `avaliacao/` e todo o conteúdo de `geracoes/`): [MIT](LICENSE).
 - Textos e dados (documentação fora de `geracoes/`, prompts, registros e resultados): [CC BY 4.0](LICENSE-CC-BY-4.0.md). A abrangência exata está nesse arquivo.
+- O PDF do TCC não é coberto por essas licenças.
 
 ## Autoria
 
